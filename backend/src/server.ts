@@ -37,7 +37,7 @@ const startServer = async () => {
 
 
     app.listen(PORT, "0.0.0.0", () => {
-      console.log(`Grilla & Co. API running on port ${PORT}`);
+      console.log(`http://localhost:${PORT}`);
     });
   } catch (error) {
     console.error("Server startup failed:", error);
